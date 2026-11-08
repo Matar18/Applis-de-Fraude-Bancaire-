@@ -20,7 +20,10 @@ def predict_view(request):
     result=None
     form=TransactionForm(request.POST or None)
 
-    if request.method=='POST' and form.is_valid():
+    if request.method=='POST' and form.is_valid() and ML_PIPELINE is None:
+        form.add_error(None, "Le modèle de détection est indisponible pour le moment.")
+
+    elif request.method=='POST' and form.is_valid():
 
         df=form.cleaned_data
 

@@ -52,14 +52,10 @@ class TransactionForm(forms.ModelForm):
 
         labels = {
             'montant': "Montant de la transaction",
-            'heure': "Heure (0-23h)",
-            'nb_transactions_24h':"Nb Transaction dans les 24h",
-            'distance_domicile':"Distance from your home",
-            'pays_etranger':"Transaction à l\'étranger",
-            'nouvelle_carte':"Carte utilisée etc",
-            'reference':"Reference (Optionnel)"
-
+            'heure': "Heure (0-23 h)",
+            'nb_transactions_24h': "Nombre de transactions sur 24 h",
+            'distance_domicile': "Distance du domicile (km)",
+            'pays_etranger': "Transaction à l'étranger",
+            'nouvelle_carte': "Nouvelle carte",
+            'reference': "Référence (optionnelle)",
         }
-
-        
-

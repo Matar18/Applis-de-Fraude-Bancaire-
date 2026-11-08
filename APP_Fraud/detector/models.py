@@ -24,9 +24,9 @@ class Transaction(models.Model):
 
     def get_niveau_risque(self):
         p=self.probabilite_fraude
-        if p>=0.8: return("Tres elevé", "danger")
-        if p>=0.5: return("Elevé", "warning")
-        if p>=0.3: return("Modere", "info")
+        if p>=0.8: return("Très élevé", "danger")
+        if p>=0.5: return("Élevé", "warning")
+        if p>=0.3: return("Modéré", "info")
         return ("Faible", "success")
     
     class Meta :
